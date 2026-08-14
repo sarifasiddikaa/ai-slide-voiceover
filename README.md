@@ -144,9 +144,6 @@ The same process is repeated for each slide in the Excel file.
 * Do not upload large generated audio files or private input data to the repository.
 * Use a sample Excel file instead of uploading personal or copyrighted presentation content.
 
-## Academic Project
-
-This project was developed as part of an NLP course assignment and demonstrates the application of modern deep-learning-based text-to-speech technology for presentation voice-over generation.
 
 ## License
 
